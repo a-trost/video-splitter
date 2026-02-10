@@ -1,0 +1,3 @@
+openai>=1.0.0
+openai-whisper
+flask>=3.0.0
